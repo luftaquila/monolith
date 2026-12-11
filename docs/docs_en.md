@@ -1,6 +1,6 @@
 # Monolith v2
 
-![](images/wide.jpg)
+![Monolith logo](images/wide.jpg)
 
 ## Overview
 
@@ -10,7 +10,7 @@ The project's inspiration was to help students (me 3 years ago) participating in
 
 This is an open-(source & hardware) project, licensed under the 🍺[Beerware License](https://spdx.org/licenses/Beerware.html) for all non-commercial use. You can find more details on the [GitHub](https://github.com/luftaquila/monolith).
 
-![](images/pcb.png)
+![3D render of the Monolith v2 logger PCB](images/pcb.png)
 
 ### Features
 
@@ -46,9 +46,9 @@ It will also make you available to blame the driver by calling them while drivin
 
 #### Compare with v1
 
-![](images/compare.jpg)
+![Monolith v1 and v2 boards side by side](images/compare.jpg)
 
-![](images/pcb.jpg)
+![Monolith v2 and v2 mini PCBs](images/pcb.jpg)
 
 * Size and build cost reduced to about 1/3.
 * Better performance and telemetry stability.
@@ -90,7 +90,7 @@ KiCAD schematic and layout are available at [device/hardware](https://github.com
 To reduce PCB manufacturing cost, exclude the `BT1` CR1220 battery holder, `L1` power inductor and `U2` ESP32-S3 module from assembly.
 Instead, purchase and solder these parts manually.
 
-![](images/esp32.png)
+![JLCPCB BOM entry for the ESP32-S3 module](images/esp32.png)
 
 Skipping `BT1` and `L1` will save you a bottle of beer (extended components fee $3 each).
 
@@ -104,7 +104,7 @@ You should use the ESP32-S3-WROOM-1 module, and do ***NOT*** use the module with
 If you only need a few PCBs, set PCBA Qty to 2 instead of 5.
 It will save you another $20 and give you 3 empty PCBs as souvenir.
 
-![](images/pcba.png)
+![JLCPCB cart with the Monolith PCBA order](images/pcba.png)
 
 </details>
 
@@ -211,7 +211,7 @@ TMA-1 automatically sets its internal clock via SNTP, so you must connect it to 
 1. Power up the device.
 1. On first boot, it creates its own Wi-Fi access point (AP) named `Monolith v2 XXXXXX`. Password is `monolith`.
 1. Connect to that AP. The setup page will automatically open in your browser. If it doesn't, navigate to [http://192.168.4.1](http://192.168.4.1) manually.\
-    ![](images/ap.png)
+    ![Monolith v2 device configuration page](images/ap.png)
 1. Set `Wi-Fi SSID` and `Wi-Fi Password` to the phone's Wi-Fi Hotspot that TMA-1 will connect to while driving (the phone that the driver will bring onboard).
 1. Set `Server Address` to your server.
     * The default server [v2.monolith.luftaquila.io](https://v2.monolith.luftaquila.io) is available to the approved users only. To apply, send me an email at [mail@luftaquila.io](mailto:mail@luftaquila.io) with your school name, desired channel name and channel key.
@@ -296,7 +296,7 @@ The GPS card shows live position data with a `Fix` / `No Fix` tag indicating sat
 
 You can send a user event or a CAN message to the device.
 
-![](images/console.png)
+![Control Hub console for user events and CAN messages](images/console.png)
 
 * User Events
     * A user event marks some meaningful points that can help with later data review.
@@ -345,7 +345,7 @@ This section enables you to change the channel name. (e.g., `RUINED IF ON` inste
 
 ##### Analog
 
-![](images/analog_ui.png)
+![Control Hub analog channel settings](images/analog_ui.png)
 
 * `Name`: The name shown on the graphs.
 * `Voltage Divider`: Turn on if you have a divider jumper connected on your PCB.
@@ -358,7 +358,7 @@ This section enables you to change the channel name. (e.g., `RUINED IF ON` inste
 
 Manage CAN message decoders. A decoder extracts useful data from the CAN message bytes.
 
-![](images/can_decoder.png)
+![Control Hub CAN message decoder dialog](images/can_decoder.png)
 
 * `Name`: The name shown on the graphs.
 * `CAN Message ID`: The message ID that desired data is included.
@@ -430,7 +430,7 @@ Refer to the *Acceptance Filter* section of the [ESP32-S3 API Reference](https:/
 
 ##### Data Downloader
 
-![](images/downloader.png)
+![Control Hub data downloader](images/downloader.png)
 
 * `Load List`: Lists all recorded log files except the current boot session.
 * `Delete All`: Deletes all recorded log files except the current boot session.
@@ -476,14 +476,14 @@ npm run build
 
 All PCBs for the Monolith project were supported by PCBWay for the prototyping.
 
-![](images/pcb.jpg)
+![Monolith v2 and v2 mini PCBs made by PCBWay](images/pcb.jpg)
 
 When selecting white, black, or matte PCB colors, the boards must meet a minimum copper-to-copper spacing requirement of 0.22 mm. In the most recent v2 mini PCB, which uses the MPU-6500 accelerometer, the pin pitch is 0.2 mm. Since I ordered the black one, I received an email that it was not possible to produce. The simplest solution was to change the color to green, blue, red, or purple. So I took the rarest one - purple.
 
-![](images/mini.jpg)
+![Monolith v2 mini PCB in purple](images/mini.jpg)
 
 After that, I received mails about the quotation, BOM list, and the issues present. Once manufacturing was complete, I received photos of the finished boards, and it took exactly two weeks from the order date to the shipping date.
 
-![](images/pack.jpg)
+![Packaged Monolith PCBs from PCBWay](images/pack.jpg)
 
 The delivered PCBs came individually packed in anti-static bags. It was surprising as I used to receive a bunch of boards wrapped together in bubble wrap. The tested board worked perfectly, and all SMD components were properly soldered with no issues such as solder bridges. Even the pads for the unassembled components came pre-tinned, making manual soldering much easier. The color of the board was beautiful as well.

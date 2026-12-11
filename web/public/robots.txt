@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /api/
+
+Sitemap: https://v2.monolith.luftaquila.io/sitemap.xml

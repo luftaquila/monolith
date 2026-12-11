@@ -11,3 +11,5 @@ echo "$(cat package.json | jq '."single-page-markdown-website".links[0] = {"text
 npx --yes -- single-page-markdown-website docs_en.md style.md --output .
 
 echo "$(cat package.json | jq 'del(."single-page-markdown-website".links[0])')" > package.json
+
+node seo.mjs

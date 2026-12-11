@@ -1,6 +1,6 @@
 # Monolith v2
 
-![](images/wide.jpg)
+![Monolith 로고](images/wide.jpg)
 
 ## 개요
 
@@ -10,7 +10,7 @@ Formula Student 및 Baja Student 대회에 참가하는 학생들의 차량 데�
 
 모든 소스코드와 하드웨어 설계도가 [GitHub](https://github.com/luftaquila/monolith)에 공개되어 있으며, 비상업적 용도에 한해 🍺[Beerware License](https://spdx.org/licenses/Beerware.html)로 자유롭게 사용할 수 있습니다.
 
-![](images/pcb.png)
+![Monolith v2 데이터로거 PCB 3D 렌더링](images/pcb.png)
 
 ### 기능
 
@@ -42,9 +42,9 @@ Formula Student 및 Baja Student 대회에 참가하는 학생들의 차량 데�
 
 #### v1 대비 변경사항
 
-![](images/compare.jpg)
+![Monolith v1과 v2 보드 비교](images/compare.jpg)
 
-![](images/pcb.jpg)
+![Monolith v2와 v2 mini PCB](images/pcb.jpg)
 
 * PCB 크기와 제작 비용이 모두 3분의 1로 줄었습니다.
 * 데이터 처리 성능과 무선통신 안정성이 대폭 개선되었습니다.
@@ -85,7 +85,7 @@ Mini 버전은 Original 대비 절반 가까운 크기로, 신용카드보다도
 
 PCB 제작비를 줄이려면 `BT1` CR1220 배터리 홀더, `L1` 전원부 인덕터, `U2` ESP32 모듈을 조립 항목에서 제외하고, 해당 부품을 따로 구매해 직접 납땜하세요.
 
-![](images/esp32.png)
+![JLCPCB BOM의 ESP32-S3 모듈 항목](images/esp32.png)
 
 `BT1`과 `L1`을 빼면 부품 종류 1개당 extended component fee $3 을 아낄 수 있습니다.
 
@@ -97,7 +97,7 @@ ESP32 모듈은 초심자에게는 직접 납땜하기가 다소 어려울 수 �
 
 PCBA Qty를 5에서 2로 조정하면 완성된 기판이 2장만 오는 대신 $20 정도를 추가로 절약할 수 있습니다.
 
-![](images/pcba.png)
+![JLCPCB 장바구니의 Monolith PCBA 주문](images/pcba.png)
 
 </details>
 
@@ -204,7 +204,7 @@ TMA-1의 무선 통신 기능(실시간 텔레메트리 및 데이터 다운로�
 1. 장치에 전원을 공급합니다.
 1. 첫 부팅 시 `Monolith v2 XXXXXX` 라는 자체 Wi-Fi AP가 생성됩니다. 비밀번호는 `monolith`입니다.
 1. 해당 AP에 연결하면 자동으로 설정 페이지가 열립니다. 열리지 않으면 브라우저에서 [http://192.168.4.1](http://192.168.4.1)에 직접 접속합니다.\
-   ![](images/ap.png)
+   ![Monolith v2 장치 설정 페이지](images/ap.png)
 1. TMA-1이 주행 중 연결할 휴대폰(드라이버가 들고 탈 휴대폰)의 핫스팟 정보를 `Wi-Fi SSID`와 `Wi-Fi Password`에 입력합니다.
 1. `Server Address`에 사용할 서버 주소를 입력합니다.
     * 기본 서버 [v2.monolith.luftaquila.io](https://v2.monolith.luftaquila.io)는 등록된 사용자만 이용 가능합니다. 사용하려면 학교명과 원하는 채널 이름 및 채널 키를 [mail@luftaquila.io](mailto:mail@luftaquila.io)로 보내주세요.
@@ -289,7 +289,7 @@ GPS 카드에서 `Fix` / `No Fix` 태그로 위성 수신 상태를 확인할 �
 
 사용자 이벤트나 CAN 메시지를 장치로 전송할 수 있습니다.
 
-![](images/console.png)
+![Control Hub 콘솔: 사용자 이벤트와 CAN 메시지 전송](images/console.png)
 
 * 사용자 이벤트
     * 사용자 이벤트는 주행 이후 데이터 리뷰에 도움이 되는 의미 있는 지점을 표시합니다.
@@ -336,7 +336,7 @@ Live Telemetry 및 Data Viewer에서 각 카드의 표시 여부를 제어합니
 
 ##### Analog
 
-![](images/analog_ui.png)
+![Control Hub 아날로그 채널 설정](images/analog_ui.png)
 
 * `Name`: 그래프에 표시할 이름
 * `Voltage Divider`: PCB에서 해당 채널의 전압 분배 점퍼를 연결한 경우 스위치를 켭니다.
@@ -349,7 +349,7 @@ Live Telemetry 및 Data Viewer에서 각 카드의 표시 여부를 제어합니
 
 CAN 메시지 디코더를 관리합니다. 디코더는 CAN 페이로드에서 유효한 데이터를 추출합니다.
 
-![](images/can_decoder.png)
+![Control Hub CAN 메시지 디코더 설정 창](images/can_decoder.png)
 
 * `Name`: 그래프에 표시할 이름
 * `CAN Message ID`: 원하는 데이터가 포함된 CAN 메시지 ID
@@ -421,7 +421,7 @@ Control Hub가 연결할 서버와 장치 설정을 변경합니다.
 
 ##### Data Downloader
 
-![](images/downloader.png)
+![Control Hub 데이터 다운로더](images/downloader.png)
 
 * `Load List`: 현재 세션을 제외한 모든 로그 파일 목록을 불러옵니다.
 * `Delete All`: 현재 세션을 제외한 모든 로그 파일을 삭제합니다.
@@ -467,14 +467,14 @@ npm run build
 
 모노리스의 모든 PCB는 PCBWay로부터 프로토타이핑을 지원받아 완성되었습니다.
 
-![](images/pcb.jpg)
+![PCBWay에서 제작한 Monolith v2와 v2 mini PCB](images/pcb.jpg)
 
 PCBWay의 경우 PCB 색상으로 흰색과 검은색, 매트 색상을 선택하면 구리 간 최소 간격이 0.22mm 이상이어야 합니다. 가장 최근에 지원받은 v2 mini PCB의 경우 가속도 센서로 사용되는 MPU-6500의 핀 간격이 0.2mm입니다. 검은색으로 주문했으나 이러한 이유로 불가하다는 메일을 받았고, 가장 간단한 해결책은 색깔을 초록, 파랑, 빨강, 보라 중 하나로 변경하는 것이라 가장 안 흔한 보라색으로 선택했습니다.
 
-![](images/mini.jpg)
+![보라색 Monolith v2 mini PCB](images/mini.jpg)
 
 이후 견적 안내, BOM 리스트, 부품 문제 안내 메일을 순서대로 받았고 정상적으로 주문되었습니다. 제작이 완료된 후에는 보드 실물 사진을 다시 메일로 받았고, 주문부터 배송 출발까지는 정확히 2주 소요되었습니다.
 
-![](images/pack.jpg)
+![포장된 Monolith PCB](images/pack.jpg)
 
 배송받은 PCB는 10장 모두 정전기 방지 포장재에 한 장씩 개별포장되어 왔는데, 항상 뽁뽁이에 감겨 오는것만 보다 개별포장된걸 보니 놀라웠습니다. 테스트해본 기판은 정상작동했고, 모든 SMD 부품은 솔더브릿지같은 문제 없이 잘 실장되어 왔습니다. 실장하지 않은 부품에도 풋프린트 위에 납이 입혀져 와 손으로 납땜하기 쉬웠으며, 보라색 색깔도 아주 맘에 들었습니다.
